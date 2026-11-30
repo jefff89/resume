@@ -1,0 +1,597 @@
+/* Jafar Abbaszade Resume — cleaned stylesheet */
+
+/* Base */
+:root {
+  --ink: #172b3a;
+  --muted-ink: #526879;
+  --accent: #176b87;
+  --accent-soft: #e8f3f7;
+  --line: #dce7ed;
+  --paper: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  padding: 2.5rem 1.25rem;
+  color: var(--ink);
+  background:
+    radial-gradient(
+      circle at 12% 8%,
+      rgba(44, 125, 160, 0.1),
+      transparent 28rem
+    ),
+    #edf2f6;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    sans-serif;
+  line-height: 1.52;
+}
+
+h1 {
+  margin-bottom: 0.1rem;
+  color: var(--ink);
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  font-weight: 750;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+h2 {
+  display: inline-block;
+  margin-bottom: 0.8rem;
+  padding-bottom: 0.45rem;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h3 {
+  margin-bottom: 0.15rem;
+  color: var(--ink);
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+a {
+  color: var(--accent);
+}
+
+.section {
+  margin-bottom: 1.45rem;
+}
+
+.section + .section {
+  margin-top: 1.45rem;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.spacer-xs {
+  height: 0.12rem;
+}
+
+/* Profile page */
+.profile-page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: min(100%, 1040px);
+  min-height: 900px;
+  margin: 0 auto 1.5rem;
+  padding: 0 3.6rem 3rem;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid rgba(23, 43, 58, 0.07);
+  border-radius: 22px;
+  box-shadow: 0 24px 70px rgba(27, 52, 69, 0.12);
+}
+
+.profile-hero {
+  position: relative;
+  margin: 0 -3.6rem 2.2rem;
+  padding: 3.2rem 1.5rem 2.2rem;
+  color: #fff;
+  background: linear-gradient(135deg, #102c3d 0%, #174e66 58%, #247c91 100%);
+  text-align: center;
+}
+
+.profile-hero::after {
+  position: absolute;
+  top: -205px;
+  right: -120px;
+  width: 340px;
+  height: 340px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(255, 255, 255, 0.035),
+    0 0 0 70px rgba(255, 255, 255, 0.025);
+  content: "";
+}
+
+.portrait-frame {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto 1.15rem;
+}
+
+.profile-hero img {
+  display: block;
+  width: 148px;
+  height: 148px;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
+  border: 5px solid rgba(255, 255, 255, 0.95);
+  border-radius: 50%;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
+.profile-hero h1 {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: #fff;
+}
+
+.profile-hero .role {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin-top: 0.8rem;
+  padding: 0.48rem 0.95rem;
+  color: #e4f4f8;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 40px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.profile-hero .role span {
+  padding: 0 0.25rem;
+  color: #8fd0df;
+}
+
+.hero-rule {
+  width: 42px;
+  height: 3px;
+  margin: 1.6rem auto 0;
+  background: #8bd0df;
+  border-radius: 4px;
+}
+
+.profile-content {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem 2.4rem;
+}
+
+.profile-info .section {
+  margin: 0;
+  padding: 1.25rem 1.35rem;
+  background: #f8fbfc;
+  border: 1px solid #e5edf1;
+  border-radius: 13px;
+}
+
+.profile-info .section + .section {
+  margin-top: 0;
+}
+
+.profile-info .section h2 {
+  display: inline-block;
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+  color: var(--accent);
+  font-size: 0.73rem;
+  letter-spacing: 0.14em;
+}
+
+.profile-info .section p {
+  color: #344e5e;
+  font-size: 0.86rem;
+  line-height: 1.75;
+}
+
+.contact-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.35rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.79rem;
+  line-height: 1.55;
+}
+
+.contact-item:last-child {
+  margin-bottom: 0;
+}
+
+.contact-label {
+  min-width: 68px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.profile-info .contact-item span:last-child {
+  overflow-wrap: anywhere;
+}
+
+.page-number {
+  display: flex;
+  justify-content: space-between;
+  max-width: 760px;
+  margin: 3rem auto 0;
+  padding-top: 0.9rem;
+  color: #8a9ba6;
+  border-top: 1px solid #e5edf1;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.page-number span {
+  color: var(--accent);
+}
+
+/* Resume content */
+.resume-page {
+  display: block;
+  width: min(100%, 1040px);
+  margin: 0 auto 1.5rem;
+  padding: 2.5rem 3rem;
+  background: var(--paper);
+  border: 1px solid rgba(23, 43, 58, 0.07);
+  border-radius: 20px;
+  box-shadow: 0 24px 70px rgba(27, 52, 69, 0.12);
+}
+
+.muted {
+  color: var(--muted-ink);
+  font-size: 0.73rem;
+  font-weight: 500;
+}
+
+.two-col-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.35rem;
+}
+
+.two-col-row .right {
+  padding: 0.2rem 0.6rem;
+  color: #315f73;
+  background: var(--accent-soft);
+  border-radius: 20px;
+  font-size: 0.69rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+ul {
+  margin-top: 0.65rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+li {
+  position: relative;
+  margin-bottom: 0.62rem;
+  padding-left: 1.1rem;
+  color: #304858;
+  font-size: 0.81rem;
+  line-height: 1.52;
+}
+
+li::before {
+  position: absolute;
+  top: 0.1rem;
+  left: 0;
+  color: var(--accent);
+  content: "▹";
+  font-size: 0.9rem;
+}
+
+.sub-experience {
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+  background: #f8fbfc;
+  border: 1px solid var(--line);
+  border-left: 3px solid #247c91;
+  border-radius: 9px;
+}
+
+.sub-experience h3 {
+  margin-bottom: 0.15rem;
+}
+
+/* Selected academic publications */
+.publications-section {
+  margin-top: 1.15rem;
+}
+
+.publication-list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.publication.sub-experience {
+  margin-top: 0;
+  padding: 0.75rem 0.9rem;
+}
+
+.publication-year {
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.045em;
+}
+
+.publication .citation {
+  margin: 0;
+  padding-left: 1.2em;
+  color: #344e5e;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  text-indent: -1.2em;
+}
+
+.publication .citation em {
+  color: #203f50;
+  font-weight: 600;
+}
+
+.publication .citation a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #b6d4de;
+  text-underline-offset: 2px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  body {
+    padding: 0.75rem;
+  }
+
+  .profile-page {
+    min-height: 0;
+    padding: 0 1.1rem 2rem;
+    border-radius: 16px;
+  }
+
+  .profile-hero {
+    margin: 0 -1.1rem 1.2rem;
+    padding: 2.2rem 1rem 1.7rem;
+  }
+
+  .profile-hero img {
+    width: 126px;
+    height: 126px;
+  }
+
+  .profile-info {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  .profile-info .section {
+    padding: 1.1rem;
+  }
+
+  .resume-page {
+    padding: 1.35rem;
+    border-radius: 16px;
+  }
+
+  .two-col-row {
+    flex-direction: row;
+  }
+}
+
+/* Print: profile on page 1, resume content on following page(s) */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    color: var(--ink);
+    background: #fff !important;
+    zoom: 1 !important;
+  }
+
+  .profile-page {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 277mm;
+    min-height: 277mm;
+    margin: 0;
+    padding: 10mm 12mm;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 4mm;
+    box-shadow: none;
+    break-after: page;
+    page-break-after: always;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .profile-hero {
+    margin: 0 -12mm 9mm;
+    padding: 15mm 8mm 10mm;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .profile-hero img {
+    width: 37mm;
+    height: 37mm;
+  }
+
+  .profile-hero h1 {
+    font-size: 25pt;
+  }
+
+  .profile-content {
+    max-width: none;
+  }
+
+  .profile-info {
+    grid-template-columns: 1fr 1fr;
+    gap: 7mm;
+  }
+
+  .profile-info .section {
+    padding: 6mm;
+    break-inside: avoid;
+  }
+
+  .profile-info .section p {
+    font-size: 9pt;
+  }
+
+  .profile-info .contact-item {
+    font-size: 8.5pt;
+  }
+
+  .page-number {
+    margin-top: 18mm;
+  }
+
+  .resume-page {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 5mm 7mm;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .resume-page .section {
+    margin: 0 !important;
+  }
+
+  .resume-page h2 {
+    margin-bottom: 2mm;
+    padding-bottom: 1.5mm;
+    font-size: 9pt;
+  }
+
+  .resume-page h3 {
+    margin-bottom: 1mm;
+    font-size: 9pt;
+    line-height: 1.15;
+  }
+
+  .resume-page .muted {
+    font-size: 7pt;
+    line-height: 1.2;
+  }
+
+  .resume-page .two-col-row {
+    gap: 2mm;
+    margin-bottom: 1mm;
+  }
+
+  .resume-page ul {
+    margin-top: 1.5mm;
+  }
+
+  .resume-page li {
+    margin-bottom: 1.5mm;
+    padding-left: 4mm;
+    font-size: 7.5pt;
+    line-height: 1.22;
+  }
+
+  .resume-page li::before {
+    top: 0;
+    font-size: 7pt;
+  }
+
+  .sub-experience {
+    margin-top: 3mm;
+    padding: 3mm 4mm;
+    background: #f8fbfc !important;
+    border: 0.7px solid var(--line);
+    border-left: 2.5px solid #247c91;
+    break-inside: avoid;
+    page-break-inside: avoid;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .sub-experience li {
+    margin-bottom: 1.3mm;
+    font-size: 7.2pt;
+    line-height: 1.2;
+  }
+
+  .publication-list {
+    gap: 2mm;
+  }
+
+  .publication.sub-experience {
+    padding: 2.5mm 3mm;
+  }
+
+  .publication-year {
+    font-size: 7pt;
+  }
+
+  .publication .citation {
+    font-size: 7.5pt;
+    line-height: 1.35;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
