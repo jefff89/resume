@@ -925,16 +925,20 @@
           color: #172b3a;
         }
         .profile-page {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
           width: 100%;
-          min-height: 0;
+          min-height: 277mm;
           height: 277mm;
           margin: 0;
-          padding: 0 12mm 10mm;
+          padding: 10mm 12mm;
           border: 1px solid #dce7ed;
           border-radius: 4mm;
           box-shadow: none;
-          break-after: page;
-          page-break-after: always;
+          break-after: auto !important;
+          page-break-after: auto !important;
+          overflow: hidden;
           print-color-adjust: exact;
           -webkit-print-color-adjust: exact;
         }
