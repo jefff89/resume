@@ -1,0 +1,1533 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>Jafar Abbaszade · Front-end &amp; AI Engineer Resume</title>
+    <meta
+      name="description"
+      content="Resume of Jafar Abbaszade, front-end developer with hands-on AI engineering experience in LLM applications, RAG, visual search, recommendation systems, and production deployment with Docker and GitHub Actions."
+    />
+    <style>
+      /* ===== RESET & GLOBAL ===== */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background: #eef2f5;
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          "Segoe UI",
+          Roboto,
+          Helvetica,
+          sans-serif;
+        color: #1a2c3e;
+        line-height: 1.45;
+        padding: 2rem 1rem;
+      }
+      .page {
+        max-width: 950px;
+        margin: 0 auto;
+        background: #ffffff;
+        border-radius: 28px;
+        box-shadow:
+          0 20px 35px -12px rgba(0, 0, 0, 0.08),
+          0 2px 6px rgba(0, 0, 0, 0.02);
+        display: grid;
+        grid-template-columns: 1fr 2.1fr;
+        gap: 0;
+        overflow: hidden;
+        transition: box-shadow 0.2s ease;
+      }
+      /* ===== TYPOGRAPHY & REFINEMENTS ===== */
+      h1 {
+        font-size: 1.6rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        background-clip: text;
+        -webkit-background-clip: text;
+        color: #000;
+        margin-bottom: 0.1rem;
+      }
+      .role {
+        font-size: 0.72rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: #2c7da0;
+        background: #eef6fb;
+        display: inline-block;
+        padding: 0.15rem 0.55rem;
+        border-radius: 40px;
+        margin-top: 0.25rem;
+      }
+      h2 {
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: #2c7da0;
+        margin-bottom: 0.5rem;
+        border-bottom: 2px solid #e2edf2;
+        padding-bottom: 0.2rem;
+        display: inline-block;
+      }
+      h3 {
+        font-size: 0.88rem;
+        font-weight: 700;
+        color: #1f3e4b;
+        margin-bottom: 0.2rem;
+        letter-spacing: -0.2px;
+      }
+      .muted {
+        font-size: 0.7rem;
+        color: #5c6f7d;
+        font-weight: 500;
+      }
+      .section {
+        margin-bottom: 0.9rem;
+      }
+      .section + .section {
+        margin-top: 0.6rem;
+      }
+      .section:last-child {
+        margin-bottom: 0;
+      }
+      .left-col {
+        background: #fbfefe;
+        padding: 1.4rem 1.2rem;
+        border-right: 1px solid #e6edf0;
+      }
+      .right-col {
+        padding: 1.4rem 1.4rem 1.4rem 1.2rem;
+        background: white;
+      }
+      .contact-item {
+        font-size: 0.78rem;
+        margin-bottom: 0.45rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.3rem;
+      }
+      .contact-label {
+        font-weight: 700;
+        color: #2c5a6e;
+        min-width: 48px;
+      }
+      .tag-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem;
+        margin-top: 0.3rem;
+      }
+      .tag {
+        font-size: 0.62rem;
+        font-weight: 500;
+        padding: 0.15rem 0.45rem;
+        background: #f0f4f9;
+        border: none;
+        border-radius: 30px;
+        color: #1e4a62;
+        transition: all 0.2s ease;
+        letter-spacing: -0.2px;
+        backdrop-filter: blur(2px);
+      }
+      .tag:hover {
+        background: #e2eaf0;
+        transform: translateY(-1px);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+      }
+      /* ===== LISTS ===== */
+      ul,
+      .right-col ul {
+        list-style: none;
+        margin-top: 0.5rem;
+        padding-left: 0;
+      }
+      li {
+        position: relative;
+        padding-left: 1.4rem;
+        color: #2c3f4c;
+        margin-bottom: 0.6rem;
+        font-size: 0.82rem;
+        line-height: 1.45;
+      }
+      li::before {
+        content: "▹";
+        position: absolute;
+        left: 0;
+        color: #2c7da0;
+        font-size: 0.75rem;
+        top: 0.1rem;
+      }
+      li ul,
+      li ol {
+        margin-top: 0.4rem;
+        margin-bottom: 0.2rem;
+        padding-left: 1rem;
+        list-style: none;
+      }
+      li li {
+        padding-right: 1.2rem !important;
+        padding-left: 1.2rem;
+        font-size: 0.72rem;
+      }
+      li li::before {
+        content: "•";
+        color: #71a5b6;
+        font-size: 0.72rem;
+        left: 0.2rem;
+        top: 0.05rem;
+      }
+      li {
+        padding-right: 0;
+      }
+      li li li {
+        padding-right: 1.6rem;
+        font-size: 0.77rem;
+      }
+      li li:last-child {
+        margin-bottom: 0;
+      }
+      .two-col-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 0.2rem;
+      }
+      .two-col-row .right {
+        font-size: 0.7rem;
+        font-weight: 500;
+        color: #588197;
+        background: #eef3f6;
+        padding: 0.2rem 0.6rem;
+        border-radius: 20px;
+        white-space: nowrap;
+      }
+      .left-col p,
+      .right-col p {
+        font-size: 0.8rem;
+        color: #2b495b;
+        line-height: 1.5;
+      }
+      .spacer-xs {
+        height: 0.1rem;
+      }
+      .spacer-sm {
+        height: 0.25rem;
+      }
+      .section + .section {
+        margin-top: 1.5rem;
+      }
+      .left-col p strong {
+        font-weight: 700;
+        color: #1b4f66;
+      }
+      @media (max-width: 620px) {
+        body {
+          padding: 1rem;
+        }
+        .page {
+          grid-template-columns: 1fr;
+          border-radius: 24px;
+        }
+        .left-col {
+          border-right: 0;
+          border-bottom: 1px solid #e2edf0;
+          padding: 1.6rem;
+        }
+        .right-col {
+          padding: 1.6rem;
+        }
+        li li {
+          padding-right: 0.8rem;
+        }
+      }
+      @media print {
+        body {
+          background: white;
+          zoom: 0.94;
+          padding: 0;
+          margin: 0;
+        }
+        .page {
+          box-shadow: none;
+          border-radius: 0;
+          max-width: 100%;
+          margin: 0;
+        }
+        .tag {
+          background: #f0f0f0;
+          border: 0.5px solid #ccc;
+          print-color-adjust: exact;
+        }
+        .tag-list {
+          break-inside: avoid;
+        }
+        li li {
+          padding-right: 0.8rem;
+        }
+        .two-col-row .right {
+          background: none;
+          border: none;
+          padding: 0;
+        }
+      }
+      .tag {
+        cursor: default;
+      }
+      .contact-item span:last-child {
+        word-break: break-word;
+      }
+      header {
+        margin-bottom: 1.2rem;
+      }
+      .left-col .section h2 {
+        margin-top: 0.2rem;
+      }
+      li li:hover::before {
+        color: #1f6e8c;
+        transition: 0.1s;
+      }
+
+      /* ===== Enhanced responsive resume polish ===== */
+      :root {
+        --ink: #172b3a;
+        --muted-ink: #526879;
+        --accent: #176b87;
+        --accent-soft: #e8f3f7;
+        --line: #dce7ed;
+        --paper: #ffffff;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        padding: 2.25rem 1.25rem;
+        color: var(--ink);
+        background: #eaf0f4;
+        line-height: 1.52;
+      }
+      .page {
+        max-width: 1040px;
+        grid-template-columns: minmax(235px, 0.82fr) minmax(0, 1.8fr);
+        border: 1px solid rgba(23, 43, 58, 0.06);
+        border-radius: 20px;
+        box-shadow: 0 24px 70px rgba(27, 52, 69, 0.12);
+      }
+      .left-col {
+        padding: 2rem 1.55rem;
+        background: linear-gradient(180deg, #f5fafc 0%, #ffffff 58%);
+        border-right: 1px solid var(--line);
+      }
+      .right-col {
+        padding: 2rem 2.1rem;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 1.7rem;
+      }
+      h1 {
+        color: var(--ink);
+        font-size: clamp(1.55rem, 2.5vw, 1.95rem);
+        line-height: 1.15;
+      }
+      .role {
+        margin-top: 0.65rem;
+        padding: 0.38rem 0.75rem;
+        color: #15566d;
+        background: var(--accent-soft);
+        font-size: 0.68rem;
+        letter-spacing: 0.055em;
+        line-height: 1.4;
+      }
+      header img {
+        width: 112px;
+        height: 112px;
+        border: 4px solid #fff;
+        box-shadow: 0 5px 18px rgba(23, 43, 58, 0.15);
+      }
+      h2 {
+        display: block;
+        width: 100%;
+        margin-bottom: 0.8rem;
+        padding-bottom: 0.45rem;
+        color: var(--accent);
+        border-bottom: 1px solid var(--line);
+        font-size: 0.76rem;
+        letter-spacing: 0.12em;
+      }
+      h3 {
+        color: var(--ink);
+        font-size: 0.96rem;
+        line-height: 1.35;
+      }
+      .section {
+        margin-bottom: 1.45rem;
+      }
+      .section + .section {
+        margin-top: 1.45rem;
+      }
+      .left-col p,
+      .right-col p {
+        color: #344e5e;
+        font-size: 0.82rem;
+      }
+      .muted {
+        color: var(--muted-ink);
+        font-size: 0.73rem;
+      }
+      .contact-item {
+        align-items: flex-start;
+        font-size: 0.77rem;
+        gap: 0.35rem;
+      }
+      .contact-label {
+        min-width: 54px;
+        color: var(--accent);
+      }
+      .tag-list {
+        gap: 0.35rem;
+        row-gap: 0.4rem;
+      }
+      .tag {
+        display: inline-block;
+        padding: 0.23rem 0.52rem;
+        border: 1px solid #e1eaf0;
+        border-radius: 7px;
+        background: #f3f7fa;
+        color: #254b60;
+        font-size: 0.66rem;
+        line-height: 1.35;
+        letter-spacing: 0;
+        backdrop-filter: none;
+      }
+      .tag:hover {
+        background: #e8f2f6;
+        box-shadow: none;
+      }
+      ul,
+      .right-col ul {
+        margin-top: 0.65rem;
+      }
+      li {
+        padding-left: 1.1rem;
+        margin-bottom: 0.62rem;
+        color: #304858;
+        font-size: 0.81rem;
+        line-height: 1.52;
+      }
+      li::before {
+        color: var(--accent);
+        font-size: 0.9rem;
+      }
+      li li {
+        padding-right: 0.2rem !important;
+        padding-left: 1rem;
+        font-size: 0.76rem;
+      }
+      .two-col-row {
+        align-items: flex-start;
+        margin-bottom: 0.35rem;
+      }
+      .two-col-row .right {
+        color: #315f73;
+        background: var(--accent-soft);
+        font-size: 0.69rem;
+      }
+      .spacer-xs {
+        height: 0.12rem;
+      }
+      .spacer-sm {
+        height: 0.45rem;
+      }
+      .dahsed {
+        margin-top: 4px;
+        border: 0;
+        border-top: 1px dashed #d1d5db;
+      }
+      @media (max-width: 620px) {
+        body {
+          padding: 0.75rem;
+        }
+        .page {
+          grid-template-columns: minmax(0, 1fr);
+          border-radius: 15px;
+        }
+        .left-col,
+        .right-col {
+          padding: 1.35rem;
+        }
+        .left-col {
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+        header {
+          margin-bottom: 1.3rem;
+        }
+        .two-col-row {
+          flex-direction: column;
+        }
+        .two-col-row .right {
+          white-space: normal;
+        }
+      }
+      @media print {
+        @page {
+          size: A4;
+          margin: 9mm;
+        }
+        body {
+          padding: 0;
+          background: #fff;
+          zoom: 0.88;
+        }
+        .page {
+          max-width: none;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+          grid-template-columns: minmax(220px, 0.82fr) minmax(0, 1.8fr);
+        }
+        .left-col,
+        .right-col {
+          padding: 1.1rem;
+        }
+        .section,
+        .two-col-row,
+        .tag-list {
+          break-inside: avoid;
+        }
+        h2,
+        h3 {
+          break-after: avoid;
+        }
+        a {
+          color: inherit;
+          text-decoration: none;
+        }
+        .tag {
+          print-color-adjust: exact;
+        }
+      }
+      .page.single-col {
+        display: block; /* override the 2-column grid */
+        margin-top: 1.5rem;
+        padding: 2rem 2.1rem;
+      }
+
+      @media (max-width: 620px) {
+        .page.single-col {
+          padding: 1.35rem;
+        }
+      }
+
+      @media print {
+        /* Scale everything so both cards fit on one A4 sheet. Tune this value. */
+        body {
+          zoom: 0.76;
+        }
+
+        .left-col,
+        .right-col {
+          padding: 0.9rem 1.1rem;
+        }
+
+        header {
+          margin-bottom: 0.9rem;
+        }
+
+        /* Second card: no page break, sits directly under the first */
+        .page.single-col {
+          margin-top: 0;
+          padding: 0.9rem 1.1rem;
+          border-top: 1px solid var(--line);
+          break-before: auto;
+          page-break-before: auto;
+          break-inside: avoid; /* fallback: if it can't fit, it moves whole to page 2 */
+          page-break-inside: avoid;
+          border-top: 2px dashed #8fa9b8;
+        }
+
+        /* Tighter vertical rhythm */
+        .section {
+          margin-bottom: 0.7rem;
+        }
+        .section + .section {
+          margin-top: 0.7rem;
+        }
+        h2 {
+          margin-bottom: 0.5rem;
+          padding-bottom: 0.3rem;
+        }
+        ul,
+        .right-col ul {
+          margin-top: 0.4rem;
+        }
+        li {
+          margin-bottom: 0.35rem;
+          line-height: 1.4;
+        }
+        li li {
+          margin-bottom: 0.25rem;
+        }
+      }
+
+      /* ===== Final print styling: two separate cards on one A4 page ===== */
+      @media print {
+        @page {
+          size: A4;
+          margin: 9mm;
+        }
+
+        body {
+          background: #fff !important;
+          padding: 0;
+          margin: 0;
+          zoom: 0.78;
+          font-size: 1.02rem;
+          line-height: 1.6;
+        }
+
+        /* Both cards share the same visual appearance */
+        .page,
+        .page.single-col {
+          background: #fff !important;
+          border: 1px solid #dce7ed !important;
+          border-radius: 14px !important;
+          box-shadow: 0 3px 12px rgba(27, 52, 69, 0.08) !important;
+          overflow: hidden;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+
+        /* First card: main resume */
+        .page:not(.single-col) {
+          max-width: none;
+          margin: 0 0 12px 0;
+          grid-template-columns: minmax(220px, 0.82fr) minmax(0, 1.8fr);
+        }
+
+        /* Second card: featured project and deployment */
+        .page.single-col {
+          display: block;
+          margin: 0;
+          padding: 0.9rem 1.1rem;
+          border-top: 1px solid #dce7ed !important;
+          border-radius: 14px !important;
+          break-before: auto;
+          page-break-before: auto;
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
+
+        .left-col,
+        .right-col {
+          padding: 0.9rem 1.1rem;
+        }
+
+        .left-col {
+          border-right: 1px solid #dce7ed;
+        }
+
+        header {
+          margin-bottom: 0.9rem;
+        }
+
+        .section {
+          margin-bottom: 0.7rem;
+        }
+
+        .section + .section {
+          margin-top: 0.7rem;
+        }
+
+        h2 {
+          margin-bottom: 0.5rem;
+          padding-bottom: 0.3rem;
+        }
+
+        ul,
+        .right-col ul {
+          margin-top: 0.4rem;
+        }
+
+        li {
+          font-size: 0.86rem;
+          line-height: 1.6;
+          margin-bottom: 0.4rem;
+        }
+
+        li li {
+          font-size: 0.8rem;
+          line-height: 1.6;
+          margin-bottom: 0.3rem;
+        }
+
+        .tag-list {
+          break-inside: avoid;
+        }
+
+        .two-col-row .right {
+          background: var(--accent-soft);
+        }
+
+        a {
+          color: inherit;
+          text-decoration: none;
+        }
+        p {
+          line-height: 1.6;
+        }
+
+        .tag {
+          font-size: 0.7rem;
+          line-height: 1.6;
+        }
+
+        .two-col-row .right {
+          font-size: 0.73rem;
+        }
+      }
+
+      /* ===== Reimagined two-part resume layout ===== */
+      body {
+        padding: 2.5rem 1.25rem;
+        background:
+          radial-gradient(
+            circle at 12% 8%,
+            rgba(44, 125, 160, 0.1),
+            transparent 28rem
+          ),
+          #edf2f6;
+      }
+      .profile-page {
+        position: relative;
+        width: min(100%, 1040px);
+        min-height: 900px;
+        margin: 0 auto 1.5rem;
+        padding: 0 3.6rem 3rem;
+        overflow: hidden;
+        background: #fff;
+        border: 1px solid rgba(23, 43, 58, 0.07);
+        border-radius: 22px;
+        box-shadow: 0 24px 70px rgba(27, 52, 69, 0.12);
+      }
+      .profile-hero {
+        position: relative;
+        margin: 0 -3.6rem 2.2rem;
+        padding: 3.2rem 1.5rem 2.2rem;
+        text-align: center;
+        color: #fff;
+        background: linear-gradient(
+          135deg,
+          #102c3d 0%,
+          #174e66 58%,
+          #247c91 100%
+        );
+      }
+      .profile-hero::after {
+        content: "";
+        position: absolute;
+        width: 340px;
+        height: 340px;
+        right: -120px;
+        top: -205px;
+        border: 1px solid rgba(255, 255, 255, 0.13);
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 35px rgba(255, 255, 255, 0.035),
+          0 0 0 70px rgba(255, 255, 255, 0.025);
+      }
+      .portrait-frame {
+        position: relative;
+        z-index: 1;
+        display: flex;
+        justify-content: center;
+        margin: 0 auto 1.15rem;
+      }
+      .profile-hero img {
+        display: block;
+        width: 148px;
+        height: 148px;
+        margin: 0;
+        object-fit: cover;
+        object-position: center;
+        border: 5px solid rgba(255, 255, 255, 0.95);
+        border-radius: 50%;
+        box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+      }
+      .profile-hero .eyebrow {
+        position: relative;
+        z-index: 1;
+        margin-bottom: 0.5rem;
+        color: #b9dce7;
+        font-size: 0.65rem;
+        font-weight: 700;
+        letter-spacing: 0.24em;
+      }
+      .profile-hero h1 {
+        position: relative;
+        z-index: 1;
+        margin: 0;
+        color: #fff;
+        font-size: clamp(2rem, 4vw, 2.65rem);
+        font-weight: 750;
+        letter-spacing: -0.045em;
+      }
+      .profile-hero .role {
+        position: relative;
+        z-index: 1;
+        margin-top: 0.8rem;
+        padding: 0.48rem 0.95rem;
+        color: #e4f4f8;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        font-size: 0.72rem;
+        letter-spacing: 0.07em;
+      }
+      .profile-hero .role span {
+        padding: 0 0.25rem;
+        color: #8fd0df;
+      }
+      .hero-rule {
+        width: 42px;
+        height: 3px;
+        margin: 1.6rem auto 0;
+        border-radius: 4px;
+        background: #8bd0df;
+      }
+      .profile-content {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .profile-info {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem 2.4rem;
+      }
+      .profile-info .section {
+        margin: 0;
+        padding: 1.25rem 1.35rem;
+        background: #f8fbfc;
+        border: 1px solid #e5edf1;
+        border-radius: 13px;
+      }
+      .profile-info .section + .section {
+        margin-top: 0;
+      }
+      .profile-info .section h2 {
+        margin-top: 0;
+        margin-bottom: 0.85rem;
+        color: #176b87;
+        font-size: 0.73rem;
+        letter-spacing: 0.14em;
+      }
+      .profile-info .section p {
+        color: #344e5e;
+        font-size: 0.86rem;
+        line-height: 1.75;
+      }
+      .profile-info .contact-item {
+        margin-bottom: 0.65rem;
+        font-size: 0.79rem;
+        line-height: 1.55;
+      }
+      .profile-info .contact-item:last-child {
+        margin-bottom: 0;
+      }
+      .profile-info .contact-label {
+        min-width: 68px;
+      }
+      .profile-info .contact-item span:last-child {
+        overflow-wrap: anywhere;
+      }
+      .page-number {
+        display: flex;
+        justify-content: space-between;
+        max-width: 760px;
+        margin: 3rem auto 0;
+        padding-top: 0.9rem;
+        color: #8a9ba6;
+        border-top: 1px solid #e5edf1;
+        font-size: 0.62rem;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+      }
+      .page-number span {
+        color: #176b87;
+      }
+      .resume-page {
+        display: block;
+        margin: 0 auto 1.5rem;
+        padding: 2.5rem 3rem;
+      }
+      .resume-page .right-col {
+        padding: 0;
+      }
+      .project-page {
+        margin: 0 auto;
+        padding: 2.5rem 3rem;
+      }
+      @media (max-width: 700px) {
+        body {
+          padding: 0.75rem;
+        }
+        .profile-page {
+          min-height: 0;
+          padding: 0 1.1rem 2rem;
+          border-radius: 16px;
+        }
+        .profile-hero {
+          margin: 0 -1.1rem 1.2rem;
+          padding: 2.2rem 1rem 1.7rem;
+        }
+        .profile-hero img {
+          width: 126px;
+          height: 126px;
+        }
+        .profile-info {
+          grid-template-columns: 1fr;
+          gap: 0.9rem;
+        }
+        .profile-info .section {
+          padding: 1.1rem;
+        }
+        .resume-page,
+        .project-page {
+          padding: 1.35rem;
+          border-radius: 16px;
+        }
+        .two-col-row {
+          flex-direction: row;
+        }
+      }
+      @media print {
+        @page {
+          size: A4;
+          margin: 10mm;
+        }
+        body {
+          padding: 0 !important;
+          margin: 0 !important;
+          background: #fff !important;
+          zoom: 1 !important;
+          color: #172b3a;
+        }
+        .profile-page {
+          width: 100%;
+          min-height: 0;
+          height: 277mm;
+          margin: 0;
+          padding: 0 12mm 10mm;
+          border: 1px solid #dce7ed;
+          border-radius: 4mm;
+          box-shadow: none;
+          break-after: page;
+          page-break-after: always;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+        .profile-hero {
+          margin: 0 -12mm 9mm;
+          padding: 15mm 8mm 10mm;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+        .profile-hero img {
+          width: 37mm;
+          height: 37mm;
+        }
+        .profile-hero h1 {
+          font-size: 25pt;
+        }
+        .profile-content {
+          max-width: none;
+        }
+        .profile-info {
+          grid-template-columns: 1fr 1fr;
+          gap: 7mm;
+        }
+        .profile-info .section {
+          padding: 6mm;
+          break-inside: avoid;
+        }
+        .profile-info .section p {
+          font-size: 9pt;
+        }
+        .profile-info .contact-item {
+          font-size: 8.5pt;
+        }
+        .page-number {
+          margin-top: 18mm;
+        }
+        .resume-page,
+        .project-page {
+          width: 100%;
+          max-width: none;
+          margin: 0;
+          padding: 8mm;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+          overflow: visible;
+        }
+        .resume-page {
+          break-after: page;
+          page-break-after: always;
+        }
+        .resume-page .right-col {
+          padding: 0;
+        }
+        .project-page {
+          break-before: auto;
+          page-break-before: auto;
+        }
+        .section,
+        .two-col-row,
+        .tag-list {
+          break-inside: avoid;
+        }
+        a {
+          color: inherit;
+          text-decoration: none;
+        }
+      }
+
+      /* ===== Academic background and selected publications ===== */
+      .academic-page {
+        width: min(100%, 1040px);
+        margin: 1.5rem auto 0;
+        padding: 2.5rem 3rem;
+        background: #fff;
+        border: 1px solid rgba(23, 43, 58, 0.07);
+        border-radius: 20px;
+        box-shadow: 0 24px 70px rgba(27, 52, 69, 0.12);
+      }
+      .academic-page .academic-intro {
+        margin: -0.15rem 0 1.5rem;
+        color: #637887;
+        font-size: 0.82rem;
+      }
+      .academic-page .education-card {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1.15rem 1.25rem;
+        margin-bottom: 2rem;
+        background: linear-gradient(110deg, #f2f8fa, #fbfdfe);
+        border: 1px solid #e1ebf0;
+        border-left: 4px solid #247c91;
+        border-radius: 12px;
+      }
+      .academic-page .education-mark {
+        display: grid;
+        place-items: center;
+        flex: 0 0 42px;
+        width: 42px;
+        height: 42px;
+        color: #176b87;
+        background: #e2f0f4;
+        border-radius: 11px;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: -0.03em;
+      }
+      .academic-page .education-card h3 {
+        margin: 0 0 0.18rem;
+        font-size: 0.98rem;
+      }
+      .academic-page .education-card p {
+        color: #607482;
+        font-size: 0.8rem;
+      }
+      .academic-page .publication-list {
+        display: grid;
+        gap: 1rem;
+        margin-top: 1rem;
+      }
+      .academic-page .publication {
+        position: relative;
+        padding: 1.1rem 1.2rem 1.1rem 1.35rem;
+        background: #fbfcfd;
+        border: 1px solid #e6edf1;
+        border-radius: 11px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .academic-page .publication::before {
+        content: "";
+        position: absolute;
+        top: 1.2rem;
+        bottom: 1.2rem;
+        left: 0;
+        width: 3px;
+        background: #8bc4d2;
+        border-radius: 3px;
+      }
+      .academic-page .publication-year {
+        margin-bottom: 0.35rem;
+        color: #176b87;
+        font-size: 0.65rem;
+        font-weight: 800;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      .academic-page .citation {
+        padding-left: 1.2em;
+        text-indent: -1.2em;
+        color: #344e5e;
+        font-size: 0.83rem;
+        line-height: 1.7;
+      }
+      .academic-page .citation em {
+        color: #203f50;
+      }
+      .academic-page a {
+        color: #176b87;
+        text-decoration: underline;
+        text-decoration-color: #b6d4de;
+        text-underline-offset: 2px;
+      }
+      .academic-page .academic-footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-top: 2rem;
+        padding-top: 0.85rem;
+        color: #8a9ba6;
+        border-top: 1px solid #e5edf1;
+        font-size: 0.62rem;
+        font-weight: 700;
+        letter-spacing: 0.15em;
+      }
+      .academic-page .academic-footer span:last-child {
+        color: #176b87;
+      }
+
+      @media (max-width: 700px) {
+        .academic-page {
+          padding: 1.35rem;
+          border-radius: 16px;
+        }
+        .academic-page .education-card {
+          align-items: flex-start;
+          padding: 1rem;
+        }
+        .academic-page .publication {
+          padding: 1rem 1rem 1rem 1.15rem;
+        }
+      }
+
+      @media print {
+        .academic-page {
+          width: 100%;
+          min-height: 277mm;
+          margin: 0;
+          padding: 10mm 8mm;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+          break-before: page;
+          page-break-before: always;
+          print-color-adjust: exact;
+          -webkit-print-color-adjust: exact;
+        }
+        .academic-page .education-card,
+        .academic-page .publication {
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
+        .academic-page .academic-footer {
+          margin-top: 18mm;
+        }
+        .academic-page a {
+          color: inherit;
+          text-decoration: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="profile-page">
+      <div class="profile-hero">
+        <div class="portrait-frame">
+          <img
+            src="./47157.jpg"
+            alt="Jafar Abbaszade"
+            style="
+              border-radius: 100%;
+              width: 120px;
+              height: 145px;
+              margin-top: 0.6rem;
+              object-fit: cover;
+            "
+          />
+        </div>
+        <!-- <p class="eyebrow">CURRICULUM VITAE</p> -->
+        <h1>Jafar Abbaszade</h1>
+        <div class="role">Front-end Developer <span>·</span> AI Engineer</div>
+        <div class="hero-rule"></div>
+      </div>
+      <div class="profile-content">
+        <div class="profile-info">
+          <section class="section">
+            <h2>Info</h2>
+            <div class="spacer-xs"></div>
+            <div class="contact-item">
+              <span class="contact-label">Phone</span
+              ><span>+98 937 890 1094</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Email</span
+              ><span>jeff.abbaszade@gmail.com</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Location</span
+              ><span>currently in Shiraz, Fars, Iran</span
+              ><span style="font-size: 0.8em; margin-left: 6em"
+                >planing to move to Yerevan by mid Dec</span
+              >
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">languages</span
+              ><span>English: fluent, Persian: natvie</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Born</span><span>1989</span>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Profile</h2>
+            <div class="spacer-xs"></div>
+            <p>
+              Front-end Developer with 5 years of experience building scalable
+              applications with React, Next.js, and TypeScript, plus hands-on AI
+              engineering and DevOps work. Built and shipped an AI shopping
+              application end to end: LLM intent routing, RAG, OpenCLIP visual
+              search, and ML product ranking, live in production on a Linux VPS
+              with Docker Compose, Traefik (HTTPS), and a GitHub Actions CI/CD
+              pipeline.
+            </p>
+          </section>
+        </div>
+      </div>
+      <div class="page-number">PROFILE <span>01</span></div>
+    </main>
+
+    <main class="page resume-page">
+      <div class="right-col">
+        <section class="section">
+          <h2>Work Experience</h2>
+          <div class="spacer-xs"></div>
+          <div class="two-col-row">
+            <div>
+              <h3>Front-end Developer</h3>
+              <div class="muted">
+                SIVANLAND (
+                <a
+                  href="https://sivanland.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><i>sivanland.com</i></a
+                >), ZIMA FANAVARI (<a
+                  href="https://maziss.ir"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><i> maziss.ir</i></a
+                >)
+              </div>
+            </div>
+            <div class="right">2022 – 2026</div>
+          </div>
+          <ul>
+            <li>
+              Developed and maintained responsive, modern user interfaces using
+              <strong>React.js</strong>, <strong>Next.js</strong>,
+              <strong>TypeScript</strong>, and the full-stack framework
+              <strong>TanStack Start</strong>.
+              <ul>
+                <li>
+                  Experienced with the latest versions of React
+                  <strong>19.2</strong>, Next.js <strong>16</strong>, and the RC
+                  version of <strong>TanStack Start</strong>, leveraging new
+                  features for improved performance, routing, and developer
+                  experience.
+                </li>
+                <li>
+                  Implemented a hybrid rendering strategy combining
+                  <strong>SSR</strong> and <strong>CSR</strong>, along with
+                  advanced caching strategies in Next.js powered by
+                  <strong>TanStack Query</strong>, significantly improving
+                  <strong>SEO</strong>, performance, and data fetching
+                  efficiency.
+                </li>
+              </ul>
+            </li>
+            <li>
+              Utilized modern UI component libraries such as
+              <strong>Tailwind CSS</strong>, <strong>Material UI</strong>, and
+              <strong>Shadcn UI</strong> to rapidly build consistent,
+              accessible, and user-friendly interfaces while maintaining a
+              scalable design system.
+            </li>
+            <li>
+              Integrated authentication and session management using
+              <strong>Clerk</strong>, <strong>Auth.js</strong>, and
+              <strong>BetterAuth</strong>, including protected routes,
+              role-based access, and secure handling of user sessions.
+            </li>
+            <li>
+              Worked with <strong>microfrontend architecture</strong> to improve
+              scalability, modularity, and independent deployment of frontend
+              features.
+              <ul>
+                <li>
+                  Implemented microfrontends using
+                  <strong>Webpack Module Federation</strong>, enabling multiple
+                  teams to develop, own, and deploy separate modules while
+                  sharing common UI components and utilities.
+                </li>
+              </ul>
+            </li>
+            <li>
+              Collaborated closely with backend developers to integrate
+              <strong>RESTful APIs</strong> and optimize end-to-end UX and
+              performance.
+              <ul>
+                <li>
+                  Gained hands-on experience with backend development using
+                  <strong>NestJS</strong>, improving communication, API design
+                  understanding, and the ability to debug and optimize
+                  full-stack workflows.
+                </li>
+              </ul>
+            </li>
+            <li>
+              Participated in code reviews and followed best practices for
+              clean, maintainable, and testable code in a
+              <strong>Scrum-based</strong> agile team, including sprint
+              planning, daily stand-ups, and retrospective meetings.
+            </li>
+          </ul>
+        </section>
+
+        <!-- <section class="section">
+          <h2>AI &amp; Development Tools</h2>
+          <div class="spacer-xs"></div>
+          <div class="tag-list" style="margin-bottom: 0.6rem">
+            <span class="tag">Claude Code</span>
+            <span class="tag">OpenCode</span>
+            <span class="tag">GitHub Copilot</span>
+            <span class="tag">Codex</span>
+            <span class="tag">Pi AI</span>
+            <span class="tag">Cursor</span>
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">LLM Integration</span>
+          </div>
+          <p style="font-size: 0.78rem; margin-top: 0.3rem">
+            Daily use of AI pair programming agents to accelerate development,
+            refactor legacy code, generate tests, and explore new architectural
+            patterns. Skilled in prompt engineering to maximize the
+            effectiveness of AI tools in the software development lifecycle.
+          </p>
+        </section> -->
+
+        <!-- <section class="section">
+          <h2>Personal</h2>
+          <div class="spacer-xs"></div>
+          <p>
+            Born: 1989 · Single. M.A. English Language &amp; Literature (Shiraz
+            University)
+          </p>
+        </section> -->
+      </div>
+    </main>
+    <main class="page single-col project-page">
+      <section class="section">
+        <h2>Featured Project · AI Shop</h2>
+        <div class="spacer-xs"></div>
+        <div class="two-col-row">
+          <div>
+            <h3>AI-Powered E-commerce &amp; Product Recommendation</h3>
+            <div class="muted">
+              Personal portfolio project. Live at
+              <a
+                href="https://supernovai.ir"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i>supernovai.ir</i>
+              </a>
+              · Full-stack / AI / DevOps
+            </div>
+          </div>
+          <div class="right">2026</div>
+        </div>
+        <ul>
+          <li>
+            Built an AI shopping assistant with a
+            <strong>Next.js / React</strong> frontend,
+            <strong>NestJS</strong> backend, and separate
+            <strong>Python / FastAPI</strong> AI service, integrating catalog
+            APIs across the application.
+          </li>
+          <li>
+            Designed an AI workflow with <strong>LangGraph</strong> to classify
+            user intent and route requests to product search, product question
+            answering, or general conversation.
+          </li>
+          <li>
+            Implemented <strong>RAG</strong> using text embeddings,
+            <strong>Chroma</strong> vector search, and
+            <strong>Ollama</strong>/<strong>OpenRouter</strong>-hosted language
+            models for product-related questions. Kept structured catalog facts
+            such as price and stock grounded in product/API data.
+          </li>
+          <li>
+            Built <strong>visual product search</strong>: shoppers upload an
+            image and get similar catalog products. The FastAPI service embeds
+            images locally with <strong>OpenCLIP</strong> and queries a
+            dedicated <strong>Chroma</strong> image collection, kept separate
+            from the text RAG index. A NestJS endpoint re-checks every match
+            against <strong>PostgreSQL</strong> for price, stock, and active
+            status, then deduplicates by product.
+          </li>
+          <li>
+            Developed a product-ranking pipeline that extracts user preferences,
+            resolves them against catalog attributes, engineers ranking
+            features, creates relevance labels, and trains an
+            <strong>LightGBM LGBMRanker</strong> with a learning-to-rank
+            objective.
+          </li>
+          <li>
+            Evaluated ranking quality with <strong>NDCG@5</strong> and separated
+            the ML workflow into feature engineering, dataset preparation,
+            labeling, data splitting, model training, and evaluation modules.
+            Used deterministic scoring as a baseline.
+          </li>
+          <!-- </ul>
+        </section>
+
+        <section class="section">
+          <h2>Production Deployment · CI/CD</h2>
+          <div class="spacer-xs"></div>
+          <div class="two-col-row">
+            <div>
+              <h3>Docker Compose + GitHub Actions on a Linux VPS</h3>
+              <div class="muted">
+                Live at
+                <a
+                  href="https://supernovai.ir"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  supernovai.ir
+                </a>
+                · Next.js, NestJS, FastAPI, PostgreSQL, Traefik
+              </div>
+            </div>
+          </div>
+          <ul> -->
+          <li>
+            Deployed a five-service stack with
+            <strong>Docker Compose</strong> on a <strong>Linux VPS</strong>.
+            <strong>Traefik</strong> serves HTTPS with
+            <strong>Let's Encrypt</strong>, and named volumes keep the database,
+            Chroma indexes, model cache, and certificates across releases.
+          </li>
+          <li>
+            Built a <strong>GitHub Actions</strong> pipeline: on every push to
+            <code>main</code>, <strong>path-based change detection</strong>
+            finds the services that changed, and a self-hosted runner on the VPS
+            pulls the code and rebuilds only those containers. A manual trigger
+            redeploys everything.
+          </li>
+          <!-- <li>
+              Debugged SSH deployments from GitHub-hosted runners that kept
+              timing out. Using <strong>nc</strong>, firewall checks, and
+              <strong>tcpdump</strong>, I showed the packets never reached the
+              server, then moved to a <strong>self-hosted runner</strong> under
+              <strong>systemd</strong>. It connects outbound only, so I removed
+              the inbound SSH key and four secrets; the VPS pulls code with a
+              read-only deploy key.
+            </li>
+            <li>
+              Made releases safe for production data: deploys never run seed or
+              re-indexing jobs and never touch volumes. Migrated the
+              <strong>PostgreSQL</strong> dump and both <strong>Chroma</strong>
+              collections to the server.
+            </li> -->
+        </ul>
+      </section>
+    </main>
+
+    <main class="academic-page">
+      <section class="section">
+        <h2>Education</h2>
+        <div class="two-col-row">
+          <div>
+            <h3>M.A. in English Literature</h3>
+            <div class="muted">Shiraz University</div>
+          </div>
+          <div class="right">2015 – 2017</div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Selected Academic Publications</h2>
+        <!-- <p class="academic-intro">
+          Selected research publications in literary studies and
+          interdisciplinary approaches to Virginia Woolf.
+        </p> -->
+
+        <div class="publication-list">
+          <article class="publication">
+            <div class="publication-year">2018 · Journal Article</div>
+            <p class="citation">
+              Parvin Ghasemi, Samira Sasani, and Jafar Abbaszadeh. “Virginia
+              Woolf, Hippolyte Taine and a Neuroscientific Approach.”
+              <em
+                >LiBRI: Linguistic and Literary Broad Research and
+                Innovation</em
+              >, vol. 7, no. 1, 2018, pp. 10–23.
+              <a
+                href="https://brain.edusoft.ro/index.php/libri/article/view/824"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i>View publication</i></a
+              >.
+            </p>
+          </article>
+
+          <article class="publication">
+            <div class="publication-year">2017 · Journal Article</div>
+            <p class="citation">
+              Parvin Ghasemi, Samira Sasani, and Jafar Abbaszadeh. “Mrs.
+              Dalloway: Consciousness, ‘Social Homeostasis,’ and Marxism.”
+              <em>Forum for World Literature Studies</em>, vol. 9, no. 4, 2017,
+              pp. 663–686.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <div class="academic-footer">
+        <span>EDUCATION &amp; RESEARCH</span>
+        <span>SELECTED PUBLICATIONS</span>
+      </div>
+    </main>
+  </body>
+</html>
