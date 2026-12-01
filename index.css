@@ -109,7 +109,8 @@ a {
 
 .profile-hero {
   position: relative;
-  margin: 0 -3.6rem 2.2rem;
+  margin: 0 0 2.2rem;
+  border-radius: 1em;
   padding: 3.2rem 1.5rem 2.2rem;
   color: #fff;
   background: linear-gradient(135deg, #102c3d 0%, #174e66 58%, #247c91 100%);
@@ -247,23 +248,6 @@ a {
 
 .profile-info .contact-item span:last-child {
   overflow-wrap: anywhere;
-}
-
-.page-number {
-  display: flex;
-  justify-content: space-between;
-  max-width: 760px;
-  margin: 3rem auto 0;
-  padding-top: 0.9rem;
-  color: #8a9ba6;
-  border-top: 1px solid #e5edf1;
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-}
-
-.page-number span {
-  color: var(--accent);
 }
 
 /* Resume content */
@@ -461,7 +445,8 @@ li::before {
   }
 
   .profile-hero {
-    margin: 0 -12mm 9mm;
+    margin: 0 0 2.2rem;
+    border-radius: 1em;
     padding: 15mm 8mm 10mm;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
@@ -498,10 +483,6 @@ li::before {
     font-size: 8.5pt;
   }
 
-  .page-number {
-    margin-top: 18mm;
-  }
-
   .resume-page {
     width: 100%;
     max-width: none;
@@ -511,10 +492,12 @@ li::before {
     border-radius: 0;
     box-shadow: none;
     overflow: visible;
+    border: 1px solid var(--line);
+    border-radius: 4mm;
   }
 
   .resume-page .section {
-    margin: 0 !important;
+    margin-bottom: 1.45rem;
   }
 
   .resume-page h2 {
@@ -569,8 +552,8 @@ li::before {
 
   .sub-experience li {
     margin-bottom: 1.3mm;
-    font-size: 7.2pt;
-    line-height: 1.2;
+    font-size: 9pt;
+    line-height: 1.5;
   }
 
   .publication-list {
@@ -591,7 +574,10 @@ li::before {
   }
 
   a {
-    color: inherit;
-    text-decoration: none;
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: #b6d4de;
+    text-underline-offset: 2px;
   }
 }
